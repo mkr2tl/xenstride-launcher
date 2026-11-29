@@ -1,14 +1,30 @@
-# Xenstride Launcher
+<p align="center">
+  <img src="assets/logo.png" alt="Xenstride logo" width="180">
+</p>
 
-Xenstride is a Windows launcher for managing third-party runtimes, downloads, updates and performance diagnostics from one place.
+<h1 align="center">Xenstride Launcher</h1>
 
-## Current status
+<p align="center">A Windows launcher for managing runtimes, downloads, updates and performance diagnostics.</p>
 
-Xenstride is in private testing. There is no public installer yet. Runtime compatibility varies by hardware and version, and successful installation does not guarantee that a runtime will work with a particular title.
+[Releases](https://github.com/mkr2tl/xenstride-launcher/releases) · [Issues](https://github.com/mkr2tl/xenstride-launcher/issues)
+
+Xenstride is currently in private testing. No public installer is available yet. Runtime support varies by hardware and version; successful installation does not guarantee gameplay.
+
+## Preview
+
+These screenshots show version 1.0.0-rc.2, an earlier development build. The current build may differ.
+
+![Xenstride Home](assets/home-rc2.png)
+
+| Runtime library | Hardware diagnostics |
+| --- | --- |
+| ![Runtime library](assets/runtimes-rc2.png) | ![Hardware diagnostics](assets/diagnostics-rc2.png) |
+
+![Downloads and updates](assets/downloads-rc2.png)
 
 ## Features
 
-- Runtime library with search, hardware compatibility information and version management.
+- Runtime library with search, compatibility information and version management.
 - Downloads, integrity checks and repair for supported packages.
 - Session history, live logs and performance measurements.
 - Hardware diagnostics and local report export.
@@ -16,11 +32,11 @@ Xenstride is in private testing. There is no public installer yet. Runtime compa
 
 ## Downloads
 
-Official builds will be available on the [Releases page](https://github.com/mkr2tl/xenstride-launcher/releases). Windows x64 is the current target platform.
+Official Windows x64 builds will be available on the [Releases page](https://github.com/mkr2tl/xenstride-launcher/releases).
 
 ## Support
 
-Report launcher bugs or suggest improvements through [GitHub Issues](https://github.com/mkr2tl/xenstride-launcher/issues). Include the launcher version, Windows version, CPU, GPU and a short description of the problem. Review diagnostic exports before sharing them.
+Report launcher bugs or suggest improvements through [GitHub Issues](https://github.com/mkr2tl/xenstride-launcher/issues). Include the launcher version, Windows version, CPU, GPU and a short description of the issue. Review diagnostic exports before sharing them.
 
 ## Third-party projects
 
