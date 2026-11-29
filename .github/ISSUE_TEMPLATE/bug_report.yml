@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a problem with Xenstride Launcher
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Launcher version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows version, CPU, GPU and RAM
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime and version (if applicable)
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the error message and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove personal paths, credentials and other sensitive information before sharing. Do not upload game files.
