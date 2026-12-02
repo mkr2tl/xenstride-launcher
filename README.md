@@ -1,8 +1,12 @@
-<img src="assets/logo.png" alt="Xenstride" width="84" align="right">
+<p align="center">
+  <img src="assets/logo.png" alt="Xenstride" width="240">
+</p>
 
-# Xenstride Launcher
+<h1 align="center">Xenstride Launcher</h1>
 
 A Windows launcher for experimental community runtimes. Install supported packages, switch versions, launch sessions and access diagnostics from one place. Available in English and French.
+
+Built with Rust, Tauri and TypeScript. This is the official public release and support repository.
 
 <!-- RELEASES:START -->
 **[Download Xenstride — Beta.4](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.4/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.4) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)

@@ -1,0 +1,2 @@
+# Release documentation automation is not launcher source code.
+/scripts/sync_release_docs.py linguist-detectable=false
