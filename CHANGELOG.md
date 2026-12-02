@@ -13,7 +13,14 @@ The complete notes for each version are available in [GitHub Releases](https://g
 
 <!-- RELEASES:END -->
 
-## Historical notes (Beta.1–Beta.4)
+## Historical notes (Beta.1–Beta.5)
+
+### [1.0.0-beta.5](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5) — 2026-12-02
+
+- Home plays the authorised cinematic shipped with the installer; Diagnostics names the reason when it is not playing.
+- The catalogue lists 19 entries: 11 installable, 3 source-only and 5 retired after legal takedowns. Eight runtimes were added.
+- Natural version ordering for non-SemVer tags, with approved-update notices shown once per session.
+- Failed launcher update signatures are discarded; network interruptions are reported as retryable.
 
 ### [1.0.0-beta.4](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.4) — 2026-12-01
 
