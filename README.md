@@ -1,39 +1,53 @@
-<img src="assets/logo.png" alt="" width="84" align="right">
+<img src="assets/logo.png" alt="Xenstride" width="84" align="right">
 
 # Xenstride Launcher
 
-Pick a runtime, keep its files and versions in one place, and see what happened when a session stops. Xenstride is a Windows desktop launcher for experimental community runtimes. The interface is available in English and French.
+A Windows launcher for experimental community runtimes. Install supported packages, switch versions, launch sessions and access diagnostics from one place. Available in English and French.
 
-**[Get the Windows x64 beta](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.2)** · [Discord](https://discord.gg/V7Ss2GYFZ5) · [Report a problem](https://github.com/mkr2tl/xenstride-launcher/issues/new/choose)
+<!-- RELEASES:START -->
+**[Download Xenstride — Beta.4](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.4/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.4) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
 
-Beta.2 replaces beta.1 and corrects the signed runtime catalogue public-key format.
+Windows 10 / 11 · x64 · Public beta
+
+## Versions
+
+| Version | Released | Status |
+| --- | --- | --- |
+| [1.0.0-beta.4](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.4) | Dec 1, 2026 | **Current beta** |
+| [1.0.0-beta.3](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.3) | Nov 30, 2026 | Previous beta |
+| [1.0.0-beta.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.2) | Nov 29, 2026 | Previous beta |
+| [1.0.0-beta.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.1) | Nov 29, 2026 | Previous beta |
+
+<!-- RELEASES:END -->
+
+[Discord](https://discord.gg/V7Ss2GYFZ5) · [Report a problem](https://github.com/mkr2tl/xenstride-launcher/issues/new/choose) · [Changelog](CHANGELOG.md)
 
 ## Install
 
-1. Download `Xenstride-Launcher-Setup.exe` from the beta release. The release includes the SHA-256 you can compare with `Get-FileHash .\Xenstride-Launcher-Setup.exe` in PowerShell.
-2. Run the setup and open **Xenstride Launcher** from Start. The setup installs per user and offers a choice of folder. Windows 10 or 11 x64 is required. If WebView2 is missing, the bundled Microsoft bootstrapper needs Internet access.
-3. Complete the hardware check. Use **Runtimes** to see which releases are available for your PC. Choose your own authorized game files if your runtime requires them.
+1. Download the Windows installer above (or choose a version from the table).
+2. Run `Xenstride-Launcher-Setup.exe` and open Xenstride from the Start menu. If WebView2 is missing, the Microsoft bootstrapper needs Internet access.
+3. Complete the hardware check, then open **Runtimes** to choose a supported package. Select your own authorized game files when required.
 
-You do not need Git, Rust, Node.js or Visual Studio to use the launcher or install an approved binary. Each runtime has its own hardware requirements. Check its details before downloading.
+No Git, Rust, Node.js or Visual Studio installation is required to use the launcher or install approved binaries. Check each runtime's hardware requirements first.
 
 ## Runtimes and sessions
 
-The catalogue shows which projects have an approved Windows package, which are installed, and which are listed for reference. Xenstride verifies approved downloads, can repair changed package files, and keeps earlier installed versions available for rollback. Sessions record process exits and retain local logs. **Diagnostics** can export a report for support.
+The catalogue lists approved Windows packages, installed versions and reference projects. Xenstride verifies approved downloads, can repair changed files and keeps earlier installed versions for rollback. Session logs and diagnostic reports are available for troubleshooting.
 
 | Runtime library | Hardware diagnostics |
 | --- | --- |
-| [![Runtime catalogue and installed versions](assets/runtimes-beta1.png)](assets/runtimes-beta1.png) | [![Hardware and driver information](assets/diagnostics-beta1.png)](assets/diagnostics-beta1.png) |
+| [![Runtime catalogue](assets/runtimes-beta1.png)](assets/runtimes-beta1.png) | [![Hardware diagnostics](assets/diagnostics-beta1.png)](assets/diagnostics-beta1.png) |
 
-[See Downloads & Updates](assets/downloads-beta1.png).
+[Downloads & Updates](assets/downloads-beta1.png) · Screenshots from Beta.1; the current interface may differ.
 
-See [catalogue and verification notes](docs/VERIFY.md) for the current catalogue revision, update checks and known limitations.
+## Before installing
 
-## What to expect from this beta
+- This is experimental software. Installation, process startup, rendering and gameplay are separate results; compatibility depends on the runtime, hardware, driver and files supplied.
+- The installer is not Authenticode-signed. Windows may show an unknown-publisher warning. Compare the installer with the SHA-256 file attached to its release; a matching hash does not establish publisher identity or safety. Launcher updates use separate artifact signatures.
+- Game files are not included or downloaded. Review diagnostic reports before sharing them.
+- The benchmark measures DXGI presentations, not unique displayed frames.
 
-- Installation and process startup are separate from rendering and gameplay. Runtime support depends on the exact version, driver, hardware and files you supply. The public Xenstride runtime may also require authorized BCPack tables for some workloads. See its release notes.
-- The benchmark reads DXGI presentations from the target process. That number cannot establish how many unique frames reached the display.
-- The installer is not signed with Windows Authenticode. Windows may show an unknown-publisher warning. The Tauri updater checks a signature on the downloaded update artifact; a SHA-256 identifies a file but does not prove its publisher or safety. See [verification notes](docs/VERIFY.md).
-- Game files are never included or downloaded. Review diagnostic reports before attaching them to a public issue.
+See [download and signature verification](docs/VERIFY.md) for details.
 
 ## Credits
 
