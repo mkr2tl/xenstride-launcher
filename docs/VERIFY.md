@@ -1,13 +1,14 @@
 # Download and signature verification
 
-The [beta.2 release](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.2) publishes an installer and SHA256SUMS.txt.
-The installer's SHA-256, as listed in the release's `SHA256SUMS.txt` and
-checked against a downloaded copy on 2026-11-30, is:
+Download the installer and `SHA256SUMS.txt` from the **same** [launcher release](https://github.com/mkr2tl/xenstride-launcher/releases). The [README](../README.md) lists the current public beta.
 
-`85e56a70e75b4c108a37fcde53c4dc8a0aae915d49ec04b1b230be319f2b54ab`
+In PowerShell, run:
 
-Compare the downloaded file with the checksum in the release. This verifies
-integrity, not publisher identity or absence of malware.
+```powershell
+Get-FileHash .\Xenstride-Launcher-Setup.exe -Algorithm SHA256
+```
+
+Compare the result with the checksum in that release. A matching hash verifies file integrity, not publisher identity or absence of malware.
 
 The Tauri update feed includes signatures for update artifacts; the feed itself
 must not be described as signed in its entirety. The catalogue uses a separate
@@ -25,19 +26,18 @@ See [Tauri updater documentation](https://v2.tauri.app/plugin/updater/).
 
 ## Runtime catalogue
 
-The signed remote catalogue (`catalogue.json` on the `catalogue` release,
+Historical catalogue snapshot (2026-11-30): the signed remote catalogue (`catalogue.json` on the `catalogue` release,
 revision 2026113001) lists one runtime entry: Xenstride `runtime-v0.5.0`. The
 other runtimes shown in the application do not come from that document.
 <!-- OWNER INPUT REQUIRED: state where the other runtime entries come from (embedded catalogue?) and the exact refresh rules. -->
 
-Known errors in revision 2026113001, to be corrected in the next signed revision:
+Known errors recorded in revision 2026113001 (not a statement about later revisions):
 the Xenstride entry cites "cool_fox release README" as the source of its
 requirements, gives its licence as `GPL-3.0` instead of `GPL-3.0-or-later`, has
 a mis-encoded French summary, and lists no tested hardware while its known
 issues mention an internal RX 9060 XT session.
 
 A beta.1 to beta.2 update and catalogue refresh were observed on the owner's
-PC after a manual update check. Other machine results and automatic startup
-checks are not independently validated.
+PC after a manual update check. See the Beta.3 and later release notes for reported update tests. These are not independent validation.
 
 <!-- OWNER INPUT REQUIRED: confirm the launcher licensing terms; no new licence is proposed. -->
