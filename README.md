@@ -38,9 +38,9 @@ If WebView2 is missing, the Microsoft bootstrapper needs Internet access.
 No Git, Rust, Node.js or Visual Studio installation is required to use the launcher or install approved binaries.
 Check each runtime's hardware requirements first.
 
-## Current version
+## Launcher features and upgrades
 
-**1.0.0-beta.5** plays the authorised Home cinematic inside the installed application, explains in Diagnostics why the background is not playing, and lists 19 catalogue entries: 11 installable packages, 3 source-only projects and 5 entries retired after legal takedowns. [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5)
+The launcher plays the authorised Home cinematic inside the installed application, explains in Diagnostics why the background is not playing, and lists 19 catalogue entries: 11 installable packages, 3 source-only projects and 5 entries retired after legal takedowns. [Beta.5 release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5)
 
 Upgrading from Beta.4 keeps the profile as it is: language, background mode, transparency, UI scale, folders, favourites, installed runtimes and their pinned versions, and the session history.
 
