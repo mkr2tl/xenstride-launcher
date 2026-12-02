@@ -8,7 +8,7 @@ A Windows launcher for experimental community runtimes. Install supported packag
 Built with Rust, Tauri and TypeScript. This is the official public release and support repository.
 
 <!-- RELEASES:START -->
-**[Download Xenstride — Beta.5.1](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.5.1/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.1) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
+**[Download Xenstride — Beta.5.2](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.5.2/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.2) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
 
 Windows 10 / 11 · x64 · Public beta
 
@@ -16,7 +16,8 @@ Windows 10 / 11 · x64 · Public beta
 
 | Version | Released | Status |
 | --- | --- | --- |
-| [1.0.0-beta.5.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.1) | Dec 2, 2026 | **Current beta** |
+| [1.0.0-beta.5.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.2) | Dec 2, 2026 | **Current beta** |
+| [1.0.0-beta.5.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.1) | Dec 2, 2026 | Previous beta |
 | [1.0.0-beta.5](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5) | Dec 2, 2026 | Previous beta |
 | [1.0.0-beta.4](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.4) | Dec 1, 2026 | Previous beta |
 | [1.0.0-beta.3](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.3) | Nov 30, 2026 | Previous beta |
