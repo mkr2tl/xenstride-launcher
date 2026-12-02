@@ -1,5 +1,20 @@
 # Launcher changelog
 
+The complete notes for each version are available in [GitHub Releases](https://github.com/mkr2tl/xenstride-launcher/releases). See the [README](README.md) for the current download.
+
+## [1.0.0-beta.4](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.4) — 2026-12-01
+
+- Selected runtime versions and manual pins are preserved; the version menu supports scrolling and keyboard navigation.
+- Duplicate install requests share one queue entry; interrupted downloads can be resumed.
+- Custom runtime import from folders or ZIP archives, with confirmation before first unverified launch.
+- Catalogue refresh fallback, runtime suggestions and cinematic resource handling.
+
+## [1.0.0-beta.3](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.3) — 2026-11-30
+
+- Automatic startup checks for launcher updates, explicit Latest available runtime mode and cinematic recovery.
+- Anonymized diagnostics, local logs and Discord Rich Presence improvements.
+- Release notes document a known VIctory-NVIDIA installation detection issue and validation limits.
+
 ## 1.0.0-beta.2 — 2026-11-29
 
 - Corrected the format of the embedded public key used for signed runtime catalogue verification.
