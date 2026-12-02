@@ -11,7 +11,7 @@ START = "<!-- RELEASES:START -->"
 END = "<!-- RELEASES:END -->"
 SETUP = "Xenstride-Launcher-Setup.exe"
 SUMS = "SHA256SUMS.txt"
-TAG = re.compile(r"v(\d+)\.(\d+)\.(\d+)(?:-(alpha|beta|rc)\.(\d+))?")
+TAG = re.compile(r"v(\d+)\.(\d+)\.(\d+)(?:-(alpha|beta|rc)\.(\d+(?:\.\d+)*))?")
 
 def select(releases, repo):
     items = []
@@ -29,7 +29,7 @@ def select(releases, repo):
             continue
         date = dt.date.fromisoformat(release["published_at"][:10])
         major, minor, patch, stage, number = match.groups()
-        key = (int(major), int(minor), int(patch), {"alpha": 0, "beta": 1, "rc": 2, None: 3}[stage], int(number or 0))
+        key = (int(major), int(minor), int(patch), {"alpha": 0, "beta": 1, "rc": 2, None: 3}[stage], tuple(map(int, number.split("."))) if number else ())
         items.append((key, tag[1:], date, f"{base}/tag/{tag}", download, stage, release.get("prerelease", False)))
     return sorted(items, reverse=True)
 
@@ -40,7 +40,7 @@ def blocks(items, repo):
     if not items:
         raise RuntimeError("No complete public launcher release found; refusing to overwrite links")
     _, version, _, notes, download, stage, pre = items[0]
-    label = f"Beta.{version.rsplit('.', 1)[1]}" if version.startswith("1.0.0-beta.") else version
+    label = f"Beta.{version.split('-beta.', 1)[1]}" if version.startswith("1.0.0-beta.") else version
     channel = "Public beta" if stage == "beta" else ("Pre-release" if pre or stage else "Public release")
     rows = []
     links = []
@@ -64,7 +64,7 @@ def replace_block(text, block):
         raise RuntimeError("Missing or duplicate release markers; refusing to overwrite document")
     return text[:text.index(START)] + block + text[text.index(END) + len(END):]
 
-def api(path, payload=None):
+def api(path, payload=None, *, method=None):
     req = urllib.request.Request(
         "https://api.github.com" + path,
         data=None if payload is None else json.dumps(payload).encode(),
@@ -73,10 +73,29 @@ def api(path, payload=None):
                  "X-GitHub-Api-Version": "2022-11-28",
                  "Content-Type": "application/json",
                  "User-Agent": "xenstride-release-docs"},
-        method="GET" if payload is None else "PUT",
+        method=method or ("GET" if payload is None else "PUT"),
     )
     with urllib.request.urlopen(req, timeout=30) as response:
         return json.load(response)
+
+def sync_beta_channel(repo, releases):
+    # This release carries the updater manifest; only repair the known stale
+    # documentation link. Leave custom descriptions and all assets untouched.
+    channel = next((r for r in releases if r.get("tag_name") == "beta"
+                    and r.get("prerelease") and not r.get("draft")), None)
+    if not channel:
+        return
+    path = f"/repos/{repo}/releases/{int(channel['id'])}"
+    live = api(path)
+    if live.get("tag_name") != "beta" or not live.get("prerelease") or live.get("draft"):
+        return
+    body = live.get("body") or ""
+    old = f"[Xenstride Launcher 1.0.0-beta.3 release](https://github.com/{repo}/releases/tag/v1.0.0-beta.3)"
+    new = f"[current Xenstride download in the README](https://github.com/{repo}#xenstride-launcher)"
+    if body.count(old) == 1:
+        api(path, {"body": body.replace(old, new)}, method="PATCH")
+        print("Updated the manual download link in the beta channel")
+
 
 def main():
     repo = os.environ["GITHUB_REPOSITORY"]
@@ -106,6 +125,7 @@ def main():
         print(f"Updated {path}")
     if not pending:
         print("Release links already up to date")
+    sync_beta_channel(repo, releases)
 
 def self_test():
     repo = "example/launcher"
@@ -126,6 +146,13 @@ def self_test():
     assert new.startswith("intro\n") and new.endswith("\nfooter\n")
     assert replace_block(new, docs["README.md"]) == new
     assert select([rel("v1.0.0-beta.1"), rel("v1.0.0")], repo)[0][1] == "1.0.0"
+    hotfixes = select([rel("v1.0.0-beta.5.2"), rel("v1.0.0-beta.5.10"),
+                       rel("v1.0.0-beta.6"), rel("v1.0.0-beta.5"),
+                       rel("v1.0.0-beta.5.1"), rel("v1.0.0-beta.5.11", complete=False)], repo)
+    assert [i[1] for i in hotfixes] == ["1.0.0-beta.6", "1.0.0-beta.5.10", "1.0.0-beta.5.2",
+                                        "1.0.0-beta.5.1", "1.0.0-beta.5"]
+    assert "Download Xenstride — Beta.5.1" in blocks(hotfixes[3:], repo)["README.md"]
+    assert hotfixes[3][4].endswith("/v1.0.0-beta.5.1/" + SETUP)
     for action in (lambda: blocks([], repo), lambda: replace_block("no markers", "x")):
         try:
             action()
