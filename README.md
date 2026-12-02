@@ -21,6 +21,7 @@ Windows 10 / 11 · x64 · Public beta
 | [1.0.0-beta.3](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.3) | Nov 30, 2026 | Previous beta |
 | [1.0.0-beta.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.2) | Nov 29, 2026 | Previous beta |
 | [1.0.0-beta.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.1) | Nov 29, 2026 | Previous beta |
+
 <!-- RELEASES:END -->
 
 [Discord](https://discord.gg/V7Ss2GYFZ5) · [Report a problem](https://github.com/mkr2tl/xenstride-launcher/issues/new/choose) · [Changelog](CHANGELOG.md)
