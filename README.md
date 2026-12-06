@@ -30,12 +30,12 @@ Windows 10 / 11 · x64 · Public beta
 ## Install or update
 
 1. Download **Xenstride-Launcher-Setup.exe** using the link above.
-2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. An existing Beta.5.2 or Beta.6.1 installation can also use its launcher update check.
+2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. An existing Beta.5.2 or Beta.6 installation can also use its launcher update check.
 3. Follow the setup assistant, select your existing authorized game folder when required, and choose a runtime and an available version from **Library**.
 
 No Git, Rust, Node.js or Visual Studio installation is required to use Xenstride. Microsoft **WebView2** is required; the included Microsoft bootstrapper needs Internet access if WebView2 is missing. Internet access is also needed to refresh metadata and download approved packages.
 
-Updates preserve your launcher preferences, managed runtime files, pinned versions and session history. Signed updates from Beta.5.2 and Beta.6.1 to Beta.6.1 were tested with isolated profiles, seven verified runtime packages and an inert local fixture. No gameplay validation is implied. Keep your own backups of important files.
+Updates preserve your launcher preferences, managed runtime files, pinned versions and session history. Signed updates from Beta.5.2 and Beta.6 to Beta.6.1 were tested with isolated profiles, seven verified runtime packages and an inert local fixture. No gameplay validation is implied. Keep your own backups of important files.
 
 ## What Beta.6.1 provides
 
