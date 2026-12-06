@@ -22,7 +22,7 @@ def select(releases, repo):
         tag = match.group()
         base = f"https://github.com/{repo}/releases"
         assets = {a["name"]: a for a in release.get("assets", []) if a.get("state") == "uploaded" and a.get("size", 0) > 0}
-        if not {SETUP, SUMS} <= assets.keys():
+        if SETUP not in assets or not re.fullmatch(r"sha256:[a-f0-9]{64}", assets[SETUP].get("digest", "")):
             continue
         download = f"{base}/download/{tag}/{SETUP}"
         if assets[SETUP].get("browser_download_url") != download:
@@ -132,9 +132,9 @@ def self_test():
     def rel(tag, draft=False, complete=True):
         return {"tag_name": tag, "draft": draft, "prerelease": True,
                 "published_at": "2026-12-01T10:00:00Z",
-                "assets": [{"name": n, "state": "uploaded", "size": 1,
+                "assets": [{"name": n, "state": "uploaded", "size": 1, "digest": "sha256:" + "a" * 64,
                             "browser_download_url": f"https://github.com/{repo}/releases/download/{tag}/{n}"}
-                           for n in ([SETUP, SUMS] if complete else [SETUP])]}
+                           for n in ([SETUP] if complete else [])]}
     items = select([rel("v1.0.0-beta.4"), rel("v1.0.0-beta.10"), rel("v1.0.0-beta.11", draft=True),
                     rel("v1.0.0-beta.12", complete=False), rel("catalogue"), rel("beta")], repo)
     assert [i[1] for i in items] == ["1.0.0-beta.10", "1.0.0-beta.4"]
