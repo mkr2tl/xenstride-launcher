@@ -8,6 +8,20 @@ A Windows launcher for experimental community runtimes. Find approved packages, 
 **[Download Xenstride — Beta.6](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.6/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.6) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
 
 Windows 10 / 11 · x64 · Public beta
+
+## Versions
+
+| Version | Released | Status |
+| --- | --- | --- |
+| [1.0.0-beta.6](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.6) | Dec 6, 2026 | **Current beta** |
+| [1.0.0-beta.5.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.2) | Dec 2, 2026 | Previous beta |
+| [1.0.0-beta.5.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.1) | Dec 2, 2026 | Previous beta |
+| [1.0.0-beta.5](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5) | Dec 2, 2026 | Previous beta |
+| [1.0.0-beta.4](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.4) | Dec 1, 2026 | Previous beta |
+| [1.0.0-beta.3](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.3) | Nov 30, 2026 | Previous beta |
+| [1.0.0-beta.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.2) | Nov 29, 2026 | Previous beta |
+| [1.0.0-beta.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.1) | Nov 29, 2026 | Previous beta |
+
 <!-- RELEASES:END -->
 
 [Discord](https://discord.gg/V7Ss2GYFZ5) · [Report a problem](https://github.com/mkr2tl/xenstride-launcher/issues/new/choose) · [Verification](docs/VERIFY.md)
