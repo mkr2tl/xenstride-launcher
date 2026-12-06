@@ -1,9 +1,9 @@
-# Download and signature verification — Beta.6
+# Download and signature verification — Beta.6.1
 
-The [Beta.6 release](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.6) contains a single user download, `Xenstride-Launcher-Setup.exe`. Technical files are stored in the separate [beta update channel](https://github.com/mkr2tl/xenstride-launcher/releases/tag/beta):
+The [Beta.6.1 release](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.6.1) contains a single user download, `Xenstride-Launcher-Setup.exe`. Technical files are stored in the separate [beta update channel](https://github.com/mkr2tl/xenstride-launcher/releases/tag/beta):
 
-- [Beta.6 SHA-256](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/SHA256SUMS-1.0.0-beta.6.txt)
-- [Beta.6 updater signature](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/Xenstride-Launcher-Setup-1.0.0-beta.6.exe.sig)
+- [Beta.6.1 SHA-256](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/SHA256SUMS-1.0.0-beta.6.1.txt)
+- [Beta.6.1 updater signature](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/Xenstride-Launcher-Setup-1.0.0-beta.6.1.exe.sig)
 - [Current updater manifest](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/latest.json)
 - [Production updater public key](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/updater-production.pub)
 - [Production catalogue public key](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/catalogue-production.pub)
@@ -16,7 +16,7 @@ Download the installer and the **version-specific** checksum, then run:
 Get-FileHash .\Xenstride-Launcher-Setup.exe -Algorithm SHA256
 ```
 
-Compare the complete value with the Beta.6 checksum file. A matching checksum establishes file integrity, not publisher identity or absence of malware. GitHub also exposes the asset's SHA-256 digest through its release API.
+Compare the complete value with the Beta.6.1 checksum file. A matching checksum establishes file integrity, not publisher identity or absence of malware. GitHub also exposes the asset's SHA-256 digest through its release API.
 
 ## Updater signature
 

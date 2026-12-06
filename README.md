@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.png" alt="Xenstride" width="220"></p>
 
-# Xenstride Launcher — Beta.6
+# Xenstride Launcher — Beta.6.1
 
 A Windows launcher for experimental community runtimes. Find approved packages, manage versions and local imports, launch sessions, and inspect diagnostics from one place. Available in **English and French**.
 
@@ -30,15 +30,17 @@ Windows 10 / 11 · x64 · Public beta
 ## Install or update
 
 1. Download **Xenstride-Launcher-Setup.exe** using the link above.
-2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. An existing Beta.5.2 installation can also use its launcher update check.
+2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. An existing Beta.5.2 or Beta.6.1 installation can also use its launcher update check.
 3. Follow the setup assistant, select your existing authorized game folder when required, and choose a runtime and an available version from **Library**.
 
 No Git, Rust, Node.js or Visual Studio installation is required to use Xenstride. Microsoft **WebView2** is required; the included Microsoft bootstrapper needs Internet access if WebView2 is missing. Internet access is also needed to refresh metadata and download approved packages.
 
-Updates preserve your launcher preferences, managed runtime files, pinned versions and session history. Beta.5.2 to Beta.6 migration was tested with isolated profiles and synthetic runtime data. Keep your own backups of important files.
+Updates preserve your launcher preferences, managed runtime files, pinned versions and session history. Signed updates from Beta.5.2 and Beta.6.1 to Beta.6.1 were tested with isolated profiles, seven verified runtime packages and an inert local fixture. No gameplay validation is implied. Keep your own backups of important files.
 
-## What Beta.6 provides
+## What Beta.6.1 provides
 
+- **Launch setup:** actionable missing-file and component messages, including verified Hydra stage16.1 setup.
+- **Restored cinematic interface:** the previously validated video and artwork, with playback paused during runtime activity.
 - **Runtime library:** approved catalogue entries, availability information, version selection and installed-version management.
 - **Local imports:** import a Windows EXE, ZIP or folder and select its entry point. Imported software remains your responsibility and requires explicit trust before launch.
 - **Verified downloads:** approved SHA-256 digests, resumable transfers and clear errors for unavailable sources.
@@ -51,9 +53,9 @@ Updates preserve your launcher preferences, managed runtime files, pinned versio
 
 | Home | Runtime library |
 | --- | --- |
-| [![Beta.6 Home](assets/beta6-home.png)](assets/beta6-home.png) | [![Beta.6 Library](assets/beta6-library.png)](assets/beta6-library.png) |
+| [![Beta.6.1 Home](assets/beta61-home.png)](assets/beta61-home.png) | [![Beta.6.1 Library](assets/beta61-library.png)](assets/beta61-library.png) |
 
-[Hardware and diagnostics](assets/beta6-system.png). Captured from the signed Beta.6 launcher on an isolated test profile; these images do not establish game compatibility.
+[Hardware and diagnostics](assets/beta61-system.png). Captured from the signed Beta.6.1 launcher on an isolated test profile; these images do not establish game compatibility.
 
 ## Requirements and compatibility
 
@@ -66,7 +68,7 @@ Upstream availability can change. Some catalogue entries are unavailable or lega
 
 ## Downloads, signatures and Windows security
 
-The Beta.6 release exposes one user download: **Xenstride-Launcher-Setup.exe**. [Checksums, the updater signature and verification instructions](docs/VERIFY.md) are kept separately in the technical update channel.
+The Beta.6.1 release exposes one user download: **Xenstride-Launcher-Setup.exe**. [Checksums, the updater signature and verification instructions](docs/VERIFY.md) are kept separately in the technical update channel.
 
 Launcher updates verify the installer with the **existing production updater key** before installation. This is separate from Windows publisher signing. The installer is **not Authenticode-signed**: Windows can show an unknown-publisher warning, and an active application-control policy may block it. Smart App Control was off on the validation PC; compatibility with it enabled has **not** been established. Do not disable Windows protections to install Xenstride.
 
