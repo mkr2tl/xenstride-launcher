@@ -1,81 +1,64 @@
-<p align="center">
-  <img src="assets/logo.png" alt="Xenstride" width="240">
-</p>
+<p align="center"><img src="assets/logo.png" alt="Xenstride" width="220"></p>
 
-<h1 align="center">Xenstride Launcher</h1>
+# Xenstride Launcher — Beta.6
 
-A Windows launcher for experimental community runtimes. Install supported packages, switch versions, launch sessions and access diagnostics from one place. Available in English and French.
-Built with Rust, Tauri and TypeScript. This is the official public release and support repository.
+A Windows launcher for experimental community runtimes. Find approved packages, manage versions and local imports, launch sessions, and inspect diagnostics from one place. Available in **English and French**.
 
 <!-- RELEASES:START -->
 **[Download Xenstride — Beta.6](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.6/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.6) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
 
 Windows 10 / 11 · x64 · Public beta
-
-## Versions
-
-| Version | Released | Status |
-| --- | --- | --- |
-| [1.0.0-beta.6](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.6) | Dec 6, 2026 | **Current beta** |
-| [1.0.0-beta.5.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.2) | Dec 2, 2026 | Previous beta |
-| [1.0.0-beta.5.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5.1) | Dec 2, 2026 | Previous beta |
-| [1.0.0-beta.5](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5) | Dec 2, 2026 | Previous beta |
-| [1.0.0-beta.4](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.4) | Dec 1, 2026 | Previous beta |
-| [1.0.0-beta.3](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.3) | Nov 30, 2026 | Previous beta |
-| [1.0.0-beta.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.2) | Nov 29, 2026 | Previous beta |
-| [1.0.0-beta.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.1) | Nov 29, 2026 | Previous beta |
-
 <!-- RELEASES:END -->
 
-[Discord](https://discord.gg/V7Ss2GYFZ5) · [Report a problem](https://github.com/mkr2tl/xenstride-launcher/issues/new/choose) · [Changelog](CHANGELOG.md)
+[Discord](https://discord.gg/V7Ss2GYFZ5) · [Report a problem](https://github.com/mkr2tl/xenstride-launcher/issues/new/choose) · [Verification](docs/VERIFY.md)
 
-## Install
+## Install or update
 
-1. Download the Windows installer above. That link is regenerated from the most recent complete release, so it always names the current beta; every earlier version stays in [All releases](https://github.com/mkr2tl/xenstride-launcher/releases).
-2. Run `Xenstride-Launcher-Setup.exe` and open Xenstride from the Start menu.
-If WebView2 is missing, the Microsoft bootstrapper needs Internet access.
-3. Complete the hardware check, then open **Runtimes** to choose a supported package. Select your own authorized game files when required.
+1. Download **Xenstride-Launcher-Setup.exe** using the link above.
+2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. An existing Beta.5.2 installation can also use its launcher update check.
+3. Follow the setup assistant, select your existing authorized game folder when required, and choose a runtime and an available version from **Library**.
 
-No Git, Rust, Node.js or Visual Studio installation is required to use the launcher or install approved binaries.
-Check each runtime's hardware requirements first.
+No Git, Rust, Node.js or Visual Studio installation is required to use Xenstride. Microsoft **WebView2** is required; the included Microsoft bootstrapper needs Internet access if WebView2 is missing. Internet access is also needed to refresh metadata and download approved packages.
 
-## Launcher features and upgrades
+Updates preserve your launcher preferences, managed runtime files, pinned versions and session history. Beta.5.2 to Beta.6 migration was tested with isolated profiles and synthetic runtime data. Keep your own backups of important files.
 
-The launcher plays the authorised Home cinematic inside the installed application, explains in Diagnostics why the background is not playing, and lists 19 catalogue entries: 11 installable packages, 3 source-only projects and 5 entries retired after legal takedowns. [Beta.5 release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5)
+## What Beta.6 provides
 
-Upgrading from Beta.4 keeps the profile as it is: language, background mode, transparency, UI scale, folders, favourites, installed runtimes and their pinned versions, and the session history.
+- **Runtime library:** approved catalogue entries, availability information, version selection and installed-version management.
+- **Local imports:** import a Windows EXE, ZIP or folder and select its entry point. Imported software remains your responsibility and requires explicit trust before launch.
+- **Verified downloads:** approved SHA-256 digests, resumable transfers and clear errors for unavailable sources.
+- **File preservation:** removal and repair distinguish managed package files from modified or user-created files.
+- **Sessions and diagnostics:** local history, hardware checks, runtime requirements and support reports that are redacted before export.
+- **Benchmarks:** contextual CPU, memory and GPU information, plus DXGI Present measurements when available.
+- **Lower background activity:** video stops during sessions, benchmarks and minimisation; static and performance modes are available.
 
-## Runtimes and sessions
+## Current interface
 
-The catalogue holds 19 entries: 11 installable Windows packages, 3 source-only projects documented with their build instructions, and 5 retired projects. Xenstride verifies approved downloads against pinned SHA-256 digests, can repair changed files and keeps earlier installed versions for rollback.
-Session logs and diagnostic reports are available for troubleshooting.
-
-Five projects answer HTTP 451 and are retired: VIctory, fxceless/victory-fork, VIctory-NVIDIA, ScarlettPort and VI-BR-PORT. They stay listed with the **Retired** status so an existing installation and its pinned version keep working, and they are never offered again. Nothing from a withdrawn repository is downloaded, mirrored or redistributed.
-
-| Runtime library | Hardware diagnostics |
+| Home | Runtime library |
 | --- | --- |
-| [![Runtime catalogue](assets/runtimes-beta1.png)](assets/runtimes-beta1.png) | [![Hardware diagnostics](assets/diagnostics-beta1.png)](assets/diagnostics-beta1.png) |
+| [![Beta.6 Home](assets/beta6-home.png)](assets/beta6-home.png) | [![Beta.6 Library](assets/beta6-library.png)](assets/beta6-library.png) |
 
-[Downloads & Updates](assets/downloads-beta1.png) · Screenshots from Beta.1; the current interface may differ.
+[Hardware and diagnostics](assets/beta6-system.png). Captured from the signed Beta.6 launcher on an isolated test profile; these images do not establish game compatibility.
 
-## Before installing
+## Requirements and compatibility
 
-- This is experimental software. Installation, process startup, rendering and gameplay are separate results; compatibility depends on the runtime, hardware, driver and files supplied.
-- The installer is not Authenticode-signed.
-Windows may show an unknown-publisher warning. Compare the installer with the `SHA256SUMS.txt` attached to its release; a matching hash does not establish publisher identity or safety. Launcher updates use separate artifact signatures.
-- Game files are not included or downloaded. Review diagnostic reports before sharing them.
-- The benchmark measures DXGI presentations, not unique displayed frames.
+- **Windows 10 or Windows 11, x64.** Release validation was performed on Windows 11; Windows 10 was not independently exercised for this build.
+- Hardware, graphics API, driver and storage requirements vary by runtime. Read its requirements and the launcher's assessment before installation.
+- Game files are **not included, downloaded or mirrored**. Supply only files you are authorized to use.
+- An installed package, a running process, observed rendering and confirmed gameplay are different results. This release's automated validation used inert fixtures and a D3D11 test workload; it does not certify gameplay across community runtimes.
 
-See [download and signature verification](docs/VERIFY.md) for details.
+Upstream availability can change. Some catalogue entries are unavailable or legally withdrawn. Unavailable downloads are reported, and legal withdrawals remain blocked without mirror workarounds. The catalogue is a reviewed list, not a promise that every upstream package remains downloadable.
 
-## Credits
+## Downloads, signatures and Windows security
 
-Xenstride is developed by MKR-2TL and Xenstride contributors. The runtime authors maintain their own projects and licenses. The catalogue credits the maintainers of the 14 active entries (11 installable and 3 source-only): `xenstride`, `ccs03`, `cool-fox`, `leonida-windows`, `lowvi`, `oldwolf-rx580`, `victory-amd-eikkapine`, `victory-hydra`, `victory-lite-didgori`, `victory-rdna4-hexnomad`, `victory-rtx3050`, `victory-unified-keel`, `viport` and `xsemu`.
+The Beta.6 release exposes one user download: **Xenstride-Launcher-Setup.exe**. [Checksums, the updater signature and verification instructions](docs/VERIFY.md) are kept separately in the technical update channel.
 
-The maintainers of VIctory, fxceless/victory-fork, VIctory-NVIDIA, ScarlettPort and VI-BR-PORT are credited without links: their repositories answered HTTP 451 and are retained only as retired catalogue entries. See the [Xenstride runtime release](https://github.com/mkr2tl/xenstride-public/releases/tag/runtime-v0.5.0) for its upstream credits and corresponding source. Launcher dependency notices are included with the installer.
-This repository hosts launcher releases and support. For a security issue, follow the [security policy](SECURITY.md).
+Launcher updates verify the installer with the **existing production updater key** before installation. This is separate from Windows publisher signing. The installer is **not Authenticode-signed**: Windows can show an unknown-publisher warning, and an active application-control policy may block it. Smart App Control was off on the validation PC; compatibility with it enabled has **not** been established. Do not disable Windows protections to install Xenstride.
 
-## Licence status
+Review exported diagnostics before sharing them. Redaction reduces personal information; hardware details and timestamps can still identify a machine. Benchmarks report DXGI Present events when available, rather than guaranteed unique displayed frames.
 
-This repository distributes the launcher and does not publish its source code.
-The launcher source is not publicly licensed here. Dependency notices accompany the installer.
+## Support and credits
+
+For a problem, include the launcher version, runtime and version, graphics driver, reproduction steps and a reviewed diagnostic report in a [GitHub issue](https://github.com/mkr2tl/xenstride-launcher/issues/new/choose). Follow the [security policy](SECURITY.md) for security reports.
+
+Xenstride is developed by MKR-2TL and Xenstride contributors. Community runtime authors maintain their own software and licences. Dependency notices and the licence for the XSEmu project mark accompany the distribution. This repository hosts official downloads, documentation and support; it does not publish the launcher source code or game files.

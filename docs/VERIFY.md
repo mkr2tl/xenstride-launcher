@@ -1,43 +1,42 @@
-# Download and signature verification
+# Download and signature verification — Beta.6
 
-Download the installer and `SHA256SUMS.txt` from the **same** [launcher release](https://github.com/mkr2tl/xenstride-launcher/releases). The [README](../README.md) lists the current public beta.
+The [Beta.6 release](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.6) contains a single user download, `Xenstride-Launcher-Setup.exe`. Technical files are stored in the separate [beta update channel](https://github.com/mkr2tl/xenstride-launcher/releases/tag/beta):
 
-In PowerShell, run:
+- [Beta.6 SHA-256](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/SHA256SUMS-1.0.0-beta.6.txt)
+- [Beta.6 updater signature](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/Xenstride-Launcher-Setup-1.0.0-beta.6.exe.sig)
+- [Current updater manifest](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/latest.json)
+- [Production updater public key](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/updater-production.pub)
+- [Production catalogue public key](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/catalogue-production.pub)
+
+## File integrity
+
+Download the installer and the **version-specific** checksum, then run:
 
 ```powershell
 Get-FileHash .\Xenstride-Launcher-Setup.exe -Algorithm SHA256
 ```
 
-Compare the result with the checksum in that release. A matching hash verifies file integrity, not publisher identity or absence of malware.
+Compare the complete value with the Beta.6 checksum file. A matching checksum establishes file integrity, not publisher identity or absence of malware. GitHub also exposes the asset's SHA-256 digest through its release API.
 
-The Tauri update feed includes signatures for update artifacts; the feed itself
-must not be described as signed in its entirety. The catalogue uses a separate
-signed-document envelope. The two public verification keys and their fingerprints
-are not published here yet.
+## Updater signature
 
-<!-- OWNER INPUT REQUIRED: publish verified public keys only, key fingerprints,
-exact encoding, signing-byte extraction procedure and rotation/revocation policy. -->
+The launcher verifies the exact installer bytes against the updater public key already embedded in Beta.5.2. The signature also authenticates the advertised version. `latest.json` carries that signature; the JSON manifest is not signed as a whole.
 
-Independent Minisign verification requires the exact original signed bytes,
-correctly decoded signature and trusted public key. Do not reserialize the
-catalogue JSON or assume the signature encoding before verifying it against
-the production format. No independent signature verification is claimed here.
-See [Tauri updater documentation](https://v2.tauri.app/plugin/updater/).
+The published `.pub` and `.sig` files use Tauri's outer Base64 encoding. Decode that outer encoding to recover the standard Minisign public-key and signature text before using an independent Minisign verifier. Verify the trusted version comment as well as the installer signature.
+
+SHA-256 fingerprints of the **decoded 42-byte Minisign public-key records**:
+
+- Updater: `8f72b00eb18fef2f454ced45456259ff29fcd643b52f1244ddb7b6ee8de33300`
+- Catalogue: `007510329d875722ca39079b3e87a61767f2b3f2d3868c74bc490f56a3d6af85`
+
+These are the existing production identities, not new signing keys. The catalogue key is distinct from the updater key. Catalogue verification uses the envelope's original UTF-8 `document` bytes, without JSON reserialization.
+
+## Windows publisher signing
+
+The installer is not Authenticode-signed. An unknown-publisher warning or application-control block can occur. Smart App Control was disabled on the validation PC; compatibility with that protection enabled was not established. Do not bypass an actual security block or disable Windows protections.
 
 ## Runtime catalogue
 
-Historical catalogue snapshot (2026-11-30): the signed remote catalogue (`catalogue.json` on the `catalogue` release,
-revision 2026113001) lists one runtime entry: Xenstride `runtime-v0.5.0`. The
-other runtimes shown in the application do not come from that document.
-<!-- OWNER INPUT REQUIRED: state where the other runtime entries come from (embedded catalogue?) and the exact refresh rules. -->
+The launcher combines its embedded reviewed catalogue with verified signed decisions from the production catalogue channel. Availability, lifecycle status and installability are separate: an approved entry may currently have no downloadable version. Legal withdrawals remain blocked and are not redirected to mirrors.
 
-Known errors recorded in revision 2026113001 (not a statement about later revisions):
-the Xenstride entry cites "cool_fox release README" as the source of its
-requirements, gives its licence as `GPL-3.0` instead of `GPL-3.0-or-later`, has
-a mis-encoded French summary, and lists no tested hardware while its known
-issues mention an internal RX 9060 XT session.
-
-A beta.1 to beta.2 update and catalogue refresh were observed on the owner's
-PC after a manual update check. See the Beta.3 and later release notes for reported update tests. These are not independent validation.
-
-<!-- OWNER INPUT REQUIRED: confirm the launcher licensing terms; no new licence is proposed. -->
+Game files are not included. Installing or starting a runtime does not prove that a game renders or works correctly.

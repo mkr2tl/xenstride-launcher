@@ -16,6 +16,36 @@ The complete notes for each version are available in [GitHub Releases](https://g
 
 <!-- RELEASES:END -->
 
+## [1.0.0-beta.6](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.6) — 2026-12-06
+
+Xenstride Beta.6 improves runtime management, protects existing installations, and introduces a clearer launcher interface in English and French.
+
+### Highlights
+
+- Manage approved runtime versions and local EXE, ZIP or folder imports from the library.
+- Preserve existing preferences, installed runtimes, pinned versions and session history when upgrading from Beta.5.2.
+- Resume interrupted downloads and verify approved packages against their recorded SHA-256 digests.
+- Keep user-created and modified files when removing or repairing managed runtime installations.
+- Review hardware requirements, session history, local diagnostics and benchmark results with clearer evidence labels.
+- Reduce background activity during sessions, benchmarks and window minimisation.
+
+### Install or update
+
+Download **Xenstride-Launcher-Setup.exe** below, or use the launcher's update check. Close running sessions before updating. The installer targets the current Windows user; development tools are not required. Microsoft WebView2 is required and its bootstrapper may need Internet access.
+
+Approved launcher updates are verified with the existing production updater key. [Checksums and verification details](https://github.com/mkr2tl/xenstride-launcher/blob/main/docs/VERIFY.md) are kept separately from the user download.
+
+### Compatibility and known limitations
+
+Windows 10/11 x64 is the supported target; this release was exercised on Windows 11. Individual runtime requirements and results depend on the hardware, graphics driver and user-supplied files. Game files are not included or downloaded.
+
+Some upstream runtime links are unavailable. Withdrawn projects remain blocked; they are not replaced with mirrors. An installed package or a started process does not establish gameplay compatibility.
+
+Benchmarks measure DXGI Present events when available, rather than guaranteed displayed frames. Missing frame measurements are reported explicitly. Review exported diagnostics before sharing them.
+
+The installer is not Authenticode-signed. Windows may show an unknown-publisher warning or block it under an active application-control policy. Compatibility with Smart App Control enabled has not been established; do not disable Windows protections to install it.
+
+
 ## Historical notes (Beta.1–Beta.5)
 
 ### [1.0.0-beta.5](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.5) — 2026-12-02
