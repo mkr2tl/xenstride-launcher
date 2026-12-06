@@ -92,8 +92,17 @@ def sync_beta_channel(repo, releases):
     body = live.get("body") or ""
     old = f"[Xenstride Launcher 1.0.0-beta.3 release](https://github.com/{repo}/releases/tag/v1.0.0-beta.3)"
     new = f"[current Xenstride download in the README](https://github.com/{repo}#xenstride-launcher)"
-    if body.count(old) == 1:
-        api(path, {"body": body.replace(old, new)}, method="PATCH")
+    revised = body.replace(old, new) if body.count(old) == 1 else body
+    # Match the generated technical copy, leaving any custom prose intact.
+    version = r"v1\.0\.0-beta\.\d+(?:\.\d+)*"
+    manual = (r"^For the application download, use \*\*\[Xenstride Launcher Beta\.\d+(?:\.\d+)*\]"
+              + r"\(https://github\.com/" + re.escape(repo) + r"/releases/tag/" + version + r"\)\*\*\.$")
+    revised = re.sub(manual, f"For the application download, use the [download link in the README](https://github.com/{repo}#install-or-update).",
+                     revised, flags=re.MULTILINE)
+    manifest = r"^The manifest points to the immutable installer on `" + version + r"`\."
+    revised = re.sub(manifest, "The manifest points to the immutable installer for the current beta.", revised, flags=re.MULTILINE)
+    if revised != body:
+        api(path, {"body": revised}, method="PATCH")
         print("Updated the manual download link in the beta channel")
 
 
