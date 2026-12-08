@@ -67,7 +67,7 @@ Updates preserve your launcher preferences, managed runtime files, pinned versio
 
 ## Requirements and compatibility
 
-- **Windows 10 or Windows 11, x64.** Release validation was performed on Windows 11; See the [Beta.7 release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7) for test coverage and limitations.
+- **Windows 10 or Windows 11, x64.** Release validation was performed on Windows 11. See the [Beta.7 release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7) for test coverage and limitations.
 - Hardware, graphics API, driver and storage requirements vary by runtime. Read its requirements and the launcher's assessment before installation.
 - Game files are **not included, downloaded or mirrored**. Supply only files you are authorized to use.
 - An installed package, a running process, observed rendering and confirmed gameplay are different results. Installation and launch preflight do not certify gameplay across community runtimes.
