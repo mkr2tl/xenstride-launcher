@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.png" alt="Xenstride" width="220"></p>
 
-# Xenstride Launcher — Beta.6.1
+# Xenstride Launcher — Beta.7
 
 A Windows launcher for experimental community runtimes. Find approved packages, manage versions and local imports, launch sessions, and inspect diagnostics from one place. Available in **English and French**.
 
@@ -31,14 +31,21 @@ Windows 10 / 11 · x64 · Public beta
 ## Install or update
 
 1. Download **Xenstride-Launcher-Setup.exe** using the link above.
-2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. An existing Beta.5.2 or Beta.6 installation can also use its launcher update check.
+2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. If you’re on Beta.6.1, you can get Beta.7 from **Settings → Updates** instead. The unpublished Beta.6.2 requires the installer above.
 3. Follow the setup assistant, select your existing authorized game folder when required, and choose a runtime and an available version from **Library**.
 
 No Git, Rust, Node.js or Visual Studio installation is required to use Xenstride. Microsoft **WebView2** is required; the included Microsoft bootstrapper needs Internet access if WebView2 is missing. Internet access is also needed to refresh metadata and download approved packages.
 
 Updates preserve your launcher preferences, managed runtime files, pinned versions and session history. Signed updates from Beta.5.2 and Beta.6 to Beta.6.1 were tested with isolated profiles, seven verified runtime packages and an inert local fixture. No gameplay validation is implied. Keep your own backups of important files.
 
-## What Beta.6.1 provides
+## Beta.7 highlights
+
+- **Optional Discord sign-in.** You can keep using Xenstride without an account.
+- **LarpCity in Library:** Windows NVIDIA v1.2.4 and the upstream AMD test build v1.2.4-amd. LarpCity manages its shaders on first launch.
+- **Automatic runtime updates are opt-in** and limited to compatible versions approved in the signed catalogue.
+- **Designer and Booster features are deferred to Beta.7.1.** Existing local themes are preserved.
+
+## Features introduced by Beta.6.1
 
 - **Launch setup:** actionable missing-file and component messages, including verified Hydra stage16.1 setup.
 - **Restored cinematic interface:** the previously validated video and artwork, with playback paused during runtime activity.
@@ -50,7 +57,7 @@ Updates preserve your launcher preferences, managed runtime files, pinned versio
 - **Benchmarks:** contextual CPU, memory and GPU information, plus DXGI Present measurements when available.
 - **Lower background activity:** video stops during sessions, benchmarks and minimisation; static and performance modes are available.
 
-## Current interface
+## Interface reference (Beta.6.1)
 
 | Home | Runtime library |
 | --- | --- |
@@ -60,16 +67,16 @@ Updates preserve your launcher preferences, managed runtime files, pinned versio
 
 ## Requirements and compatibility
 
-- **Windows 10 or Windows 11, x64.** Release validation was performed on Windows 11; Windows 10 was not independently exercised for this build.
+- **Windows 10 or Windows 11, x64.** Release validation was performed on Windows 11; See the [Beta.7 release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7) for test coverage and limitations.
 - Hardware, graphics API, driver and storage requirements vary by runtime. Read its requirements and the launcher's assessment before installation.
 - Game files are **not included, downloaded or mirrored**. Supply only files you are authorized to use.
-- An installed package, a running process, observed rendering and confirmed gameplay are different results. This release's automated validation used inert fixtures and a D3D11 test workload; it does not certify gameplay across community runtimes.
+- An installed package, a running process, observed rendering and confirmed gameplay are different results. Installation and launch preflight do not certify gameplay across community runtimes.
 
 Upstream availability can change. Some catalogue entries are unavailable or legally withdrawn. Unavailable downloads are reported, and legal withdrawals remain blocked without mirror workarounds. The catalogue is a reviewed list, not a promise that every upstream package remains downloadable.
 
 ## Downloads, signatures and Windows security
 
-The Beta.6.1 release exposes one user download: **Xenstride-Launcher-Setup.exe**. [Checksums, the updater signature and verification instructions](docs/VERIFY.md) are kept separately in the technical update channel.
+The Beta.7 release exposes one user download: **Xenstride-Launcher-Setup.exe**. [Checksums, the updater signature and verification instructions](docs/VERIFY.md) are kept separately in the technical update channel.
 
 Launcher updates verify the installer with the **existing production updater key** before installation. This is separate from Windows publisher signing. The installer is **not Authenticode-signed**: Windows can show an unknown-publisher warning, and an active application-control policy may block it. Smart App Control was off on the validation PC; compatibility with it enabled has **not** been established. Do not disable Windows protections to install Xenstride.
 
