@@ -76,7 +76,7 @@ Upstream availability can change. Some catalogue entries are unavailable or lega
 
 ## Downloads, signatures and Windows security
 
-The Beta.7 release exposes one user download: **Xenstride-Launcher-Setup.exe**. [Checksums, the updater signature and verification instructions](docs/VERIFY.md) are kept separately in the technical update channel.
+The Beta.7 release exposes one user download: **Xenstride-Launcher-Setup.exe**. For this installer, use the [Beta.7 SHA-256 checksum](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/SHA256SUMS-1.0.0-beta.7.txt) and the [Beta.7 updater signature](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/Xenstride-Launcher-Setup-1.0.0-beta.7.exe.sig). The [verification guide](docs/VERIFY.md) shows the procedure using Beta.6.1 as an example; use the Beta.7 files linked here for Beta.7.
 
 Launcher updates verify the installer with the **existing production updater key** before installation. This is separate from Windows publisher signing. The installer is **not Authenticode-signed**: Windows can show an unknown-publisher warning, and an active application-control policy may block it. Smart App Control was off on the validation PC; compatibility with it enabled has **not** been established. Do not disable Windows protections to install Xenstride.
 
