@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.png" alt="Xenstride" width="220"></p>
 
-# Xenstride Launcher — Beta.7
+# Xenstride Launcher
 
 A Windows launcher for experimental community runtimes. Find approved packages, manage versions and local imports, launch sessions, and inspect diagnostics from one place. Available in **English and French**.
 
@@ -32,7 +32,7 @@ Windows 10 / 11 · x64 · Public beta
 ## Install or update
 
 1. Download **Xenstride-Launcher-Setup.exe** using the link above.
-2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. If you’re on Beta.6.1, you can get Beta.7 from **Settings → Updates** instead. The unpublished Beta.6.2 requires the installer above.
+2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. If you’re on Beta.6.1, you can get the current beta from **Settings → Updates** instead. The unpublished Beta.6.2 requires the installer above.
 3. Follow the setup assistant, select your existing authorized game folder when required, and choose a runtime and an available version from **Library**.
 
 No Git, Rust, Node.js or Visual Studio installation is required to use Xenstride. Microsoft **WebView2** is required; the included Microsoft bootstrapper needs Internet access if WebView2 is missing. Internet access is also needed to refresh metadata and download approved packages.
@@ -40,6 +40,8 @@ No Git, Rust, Node.js or Visual Studio installation is required to use Xenstride
 Updates preserve your launcher preferences, managed runtime files, pinned versions and session history. Signed updates from Beta.5.2 and Beta.6 to Beta.6.1 were tested with isolated profiles, seven verified runtime packages and an inert local fixture. No gameplay validation is implied. Keep your own backups of important files.
 
 ## Beta.7 highlights
+
+The Beta.7.0.1 hotfix simplifies Home and prevents NVIDIA-only runtimes from being selected by default on AMD hardware. See the [hotfix notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7.0.1) for details.
 
 - **Optional Discord sign-in.** You can keep using Xenstride without an account.
 - **LarpCity in Library:** Windows NVIDIA v1.2.4 and the upstream AMD test build v1.2.4-amd. LarpCity manages its shaders on first launch.
@@ -77,7 +79,7 @@ Upstream availability can change. Some catalogue entries are unavailable or lega
 
 ## Downloads, signatures and Windows security
 
-The Beta.7 release exposes one user download: **Xenstride-Launcher-Setup.exe**. For this installer, use the [Beta.7 SHA-256 checksum](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/SHA256SUMS-1.0.0-beta.7.txt) and the [Beta.7 updater signature](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/Xenstride-Launcher-Setup-1.0.0-beta.7.exe.sig). The [verification guide](docs/VERIFY.md) shows the procedure using Beta.6.1 as an example; use the Beta.7 files linked here for Beta.7.
+The current release exposes one user download: **Xenstride-Launcher-Setup.exe**. For Beta.7.0.1, use the [SHA-256 checksum](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/SHA256SUMS-1.0.0-beta.7.0.1.txt) and the [updater signature](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/Xenstride-Launcher-Setup-1.0.0-beta.7.0.1.exe.sig). The [verification guide](docs/VERIFY.md) uses Beta.6.1 as an example; always use the files for the exact version you downloaded.
 
 Launcher updates verify the installer with the **existing production updater key** before installation. This is separate from Windows publisher signing. The installer is **not Authenticode-signed**: Windows can show an unknown-publisher warning, and an active application-control policy may block it. Smart App Control was off on the validation PC; compatibility with it enabled has **not** been established. Do not disable Windows protections to install Xenstride.
 
