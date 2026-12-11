@@ -2,7 +2,9 @@
 
 # Xenstride Launcher
 
-A Windows launcher for experimental community runtimes. Find approved packages, manage versions and local imports, launch sessions, and inspect diagnostics from one place. Available in **English and French**.
+Xenstride is a Windows launcher for community runtimes. Install from the catalogue or import a local build, switch versions, and check diagnostics when a launch fails. Available in English and French.
+
+**[Official website: xenstride.com](https://xenstride.com/)**
 
 <!-- RELEASES:START -->
 **[Download Xenstride — Beta.7.0.1](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.7.0.1/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7.0.1) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
