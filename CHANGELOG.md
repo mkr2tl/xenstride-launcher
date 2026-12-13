@@ -5,6 +5,7 @@ The complete notes for each version are available in [GitHub Releases](https://g
 <!-- RELEASES:START -->
 ## Release notes by version
 
+- [1.0.0-beta.7.1.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7.1.1) — Dec 13, 2026
 - [1.0.0-beta.7.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7.1) — Dec 13, 2026
 - [1.0.0-beta.7.0.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7.0.2) — Dec 11, 2026
 - [1.0.0-beta.7.0.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7.0.1) — Dec 9, 2026
