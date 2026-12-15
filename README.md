@@ -2,7 +2,7 @@
 
 # Xenstride Launcher
 
-Xenstride is a Windows launcher for community runtimes. Install from the catalogue or import a local build, switch versions, and check diagnostics when a launch fails. Available in English and French.
+Xenstride is a Windows launcher for community runtimes. Install from the catalogue or import a local build, switch versions, and check diagnostics when a launch fails. Available in English, French and German.
 
 **[Official website: xenstride.com](https://xenstride.com/)**
 
@@ -53,7 +53,7 @@ The Beta.7.0.1 hotfix simplifies Home and prevents NVIDIA-only runtimes from bei
 - **Optional Discord sign-in.** You can keep using Xenstride without an account.
 - **LarpCity in Library:** Windows NVIDIA v1.2.4 and the upstream AMD test build v1.2.4-amd. LarpCity manages its shaders on first launch.
 - **Automatic runtime updates are opt-in** and limited to compatible versions approved in the signed catalogue.
-- **Designer and Booster features are deferred to Beta.7.1.** Existing local themes are preserved.
+- **Designer:** Beta 8 improves theme and preset management and preserves existing local themes.
 
 ## Features introduced by Beta.6.1
 
@@ -86,10 +86,10 @@ Upstream availability can change. Some catalogue entries are unavailable or lega
 
 ## Downloads, signatures and Windows security
 
-The current release exposes one user download: **Xenstride-Launcher-Setup.exe**. GitHub lists this SHA-256 for the Beta.7.1.2 installer:
+The current release exposes one user download: **Xenstride-Launcher-Setup.exe**. GitHub lists this SHA-256 for the Beta.8.0 installer:
 
 ```text
-30b109f0f0aadbdac0a43204c26b4d91fea31487f28c8eebf8cfe296b3c13828
+b11da1b45ad6ab657c49be58d58b32e8f8ad82583f2313159b1e26f9ad20a5c7
 ```
 
 The updater signature for the current beta is in the [beta update manifest](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/latest.json). The [verification guide](docs/VERIFY.md) uses Beta.6.1 as an example; always verify the exact version you downloaded.
