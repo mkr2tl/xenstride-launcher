@@ -6,6 +6,9 @@ Xenstride is a Windows launcher for community runtimes. Install from the catalog
 
 **[Official website: xenstride.com](https://xenstride.com/)**
 
+> [!IMPORTANT]
+> **Beta 8.0.2 is a maintenance build.** You can’t launch games from it right now. If you already have 8.0.2, you won’t need to reinstall when maintenance ends.
+
 <!-- RELEASES:START -->
 **[Download Xenstride — Beta.8.0.2](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.8.0.2/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0.2) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
 
