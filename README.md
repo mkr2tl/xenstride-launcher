@@ -87,10 +87,10 @@ Upstream availability can change. Some catalogue entries are unavailable or lega
 
 ## Downloads, signatures and Windows security
 
-The current release exposes one user download: **Xenstride-Launcher-Setup.exe**. GitHub lists this SHA-256 for the Beta.8.0 installer:
+The current release exposes one user download: **Xenstride-Launcher-Setup.exe**. GitHub lists this SHA-256 for the Beta.8.0.1 installer:
 
 ```text
-b11da1b45ad6ab657c49be58d58b32e8f8ad82583f2313159b1e26f9ad20a5c7
+f084c4a996f28697a1ea1cc8b0a8cb7f601fd03f143d53616df07f6262b4218e
 ```
 
 The updater signature for the current beta is in the [beta update manifest](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/latest.json). The [verification guide](docs/VERIFY.md) uses Beta.6.1 as an example; always verify the exact version you downloaded.
