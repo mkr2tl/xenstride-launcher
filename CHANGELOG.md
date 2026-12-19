@@ -1,12 +1,14 @@
 # Launcher changelog
 
+Development of Xenstride Launcher has ended. Beta 8.0.1 is the final Legacy release. We are now working on Xenstride Next, a separate project in experimental development. We are not announcing features or a release date.
+
 The complete notes for each version are available in [GitHub Releases](https://github.com/mkr2tl/xenstride-launcher/releases). See the [README](README.md) for the current download.
 
 <!-- RELEASES:START -->
 ## Release notes by version
 
-- [1.0.0-beta.9](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.9) — Dec 18, 2026
-- [1.0.0-beta.8.0.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0.2) — Dec 16, 2026
+- [1.0.0-beta.9](#legacy-beta9-history) — Dec 18, 2026
+- [1.0.0-beta.8.0.2](#legacy-beta802-history) — Dec 16, 2026
 - [1.0.0-beta.8.0.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0.1) — Dec 16, 2026
 - [1.0.0-beta.8.0](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0) — Dec 15, 2026
 - [1.0.0-beta.7.1.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7.1.2) — Dec 14, 2026
@@ -88,3 +90,73 @@ The installer is not Authenticode-signed. Windows may show an unknown-publisher 
 ### 1.0.0-beta.1 — 2026-11-29
 
 - Initial public experimental beta.
+
+
+<a id="legacy-beta802-history"></a>
+
+## Archived release record: v1.0.0-beta.8.0.2
+
+Historical notes, retained as originally published. This version is not the Legacy download.
+
+## Temporary maintenance
+
+
+
+Beta 8.0.2 opens to a maintenance screen. Your saves, installed runtimes and settings are left as they are. You can install the next update from that screen.
+
+
+
+
+<a id="legacy-beta9-history"></a>
+
+## Archived release record: v1.0.0-beta.9
+
+Historical notes, retained as originally published. This version is not the Legacy download.
+
+# Xenstride Launcher Beta 9
+
+
+
+Approved for publication.
+
+
+
+Version: `1.0.0-beta.9`
+
+
+
+## What's new
+
+
+
+Xenstride Launcher is back in full. Beta 9 replaces the temporary Beta 8.0.2 maintenance screen with the complete app: Home, Library, Downloads, Settings, Designer, Account and Winter Vault.
+
+
+
+The built-in install assistant is back too. It installs the game from the included torrent and copies the companion executable into the folder you choose. If you already have the game, the "I already have the game" option is still there.
+
+
+
+## Improvements and fixes
+
+
+
+- The installer blocks unsafe folders, like a whole drive, and checks free space and write access before it starts.
+
+- Download progress now shows 1% as soon as data arrives instead of staying at 0%.
+
+- File verification messages are clearer.
+
+- New Designer libraries no longer show a repair warning before you save a theme.
+
+- Uninstalling keeps files you changed or added yourself.
+
+
+
+## Notes
+
+
+
+- Beta 9 is for Windows x64 only. Linux, macOS and Steam Deck are not supported.
+
+- The official installer comes with a Minisign updater signature and a SHA-256 checksum. It does not have a Windows Authenticode signature. Check the official package before running it.
