@@ -42,7 +42,7 @@ Windows 10 / 11 · x64 · Public beta
 ## Install or update
 
 1. Download **Xenstride-Launcher-Setup.exe** using the link above.
-2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu. If you’re on Beta.6.1, you can get the current beta from **Settings → Updates** instead. The unpublished Beta.6.2 requires the installer above.
+2. Close running runtime sessions, run the installer, and open Xenstride from the Start menu.
 3. Follow the setup assistant, select your existing authorized game folder when required, and choose a runtime and an available version from **Library**.
 
 No Git, Rust, Node.js or Visual Studio installation is required to use Xenstride. Microsoft **WebView2** is required; the included Microsoft bootstrapper needs Internet access if WebView2 is missing. Internet access is also needed to refresh metadata and download approved packages.
@@ -82,7 +82,7 @@ The Beta.7.0.1 hotfix simplifies Home and prevents NVIDIA-only runtimes from bei
 
 - **Windows 10 or Windows 11, x64.** Release validation was performed on Windows 11. See the [Beta.7 release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7) for test coverage and limitations.
 - Hardware, graphics API, driver and storage requirements vary by runtime. Read its requirements and the launcher's assessment before installation.
-- Game files are **not included, downloaded or mirrored**. Supply only files you are authorized to use.
+- Supply only files you are authorized to use.
 - An installed package, a running process, observed rendering and confirmed gameplay are different results. Installation and launch preflight do not certify gameplay across community runtimes.
 
 Upstream availability can change. Some catalogue entries are unavailable or legally withdrawn. Unavailable downloads are reported, and legal withdrawals remain blocked without mirror workarounds. The catalogue is a reviewed list, not a promise that every upstream package remains downloadable.
