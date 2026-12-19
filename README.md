@@ -8,6 +8,8 @@ Development of Xenstride Launcher has ended. **Beta 8.0.1 is the final Legacy re
 
 Windows 10 / 11 · x64 · English, French and German
 
+<a id="install-or-update"></a>
+
 ## Install
 
 1. Back up your launcher data and close the launcher and any running runtimes.
