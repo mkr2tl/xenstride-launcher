@@ -10,7 +10,7 @@ Xenstride is a Windows launcher for community runtimes. Install from the catalog
 > **Beta 8.0.2 is a maintenance build.** You can’t launch games from it right now. If you already have 8.0.2, you won’t need to reinstall when maintenance ends.
 
 <!-- RELEASES:START -->
-**[Download Xenstride — Beta.8.0.2](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.8.0.2/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0.2) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
+**[Download Xenstride — Beta.9](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.9/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.9) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
 
 Windows 10 / 11 · x64 · Public beta
 
@@ -18,7 +18,8 @@ Windows 10 / 11 · x64 · Public beta
 
 | Version | Released | Status |
 | --- | --- | --- |
-| [1.0.0-beta.8.0.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0.2) | Dec 16, 2026 | **Current beta** |
+| [1.0.0-beta.9](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.9) | Dec 18, 2026 | **Current beta** |
+| [1.0.0-beta.8.0.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0.2) | Dec 16, 2026 | Previous beta |
 | [1.0.0-beta.8.0.1](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0.1) | Dec 16, 2026 | Previous beta |
 | [1.0.0-beta.8.0](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.8.0) | Dec 15, 2026 | Previous beta |
 | [1.0.0-beta.7.1.2](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.7.1.2) | Dec 14, 2026 | Previous beta |
