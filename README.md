@@ -6,9 +6,6 @@ Xenstride is a Windows launcher for community runtimes. Install from the catalog
 
 **[Official website: xenstride.com](https://xenstride.com/)**
 
-> [!IMPORTANT]
-> **Beta 8.0.2 is a maintenance build.** You can’t launch games from it right now. If you already have 8.0.2, you won’t need to reinstall when maintenance ends.
-
 <!-- RELEASES:START -->
 **[Download Xenstride — Beta.9](https://github.com/mkr2tl/xenstride-launcher/releases/download/v1.0.0-beta.9/Xenstride-Launcher-Setup.exe)** · [Release notes](https://github.com/mkr2tl/xenstride-launcher/releases/tag/v1.0.0-beta.9) · [All releases](https://github.com/mkr2tl/xenstride-launcher/releases)
 
@@ -92,10 +89,10 @@ Upstream availability can change. Some catalogue entries are unavailable or lega
 
 ## Downloads, signatures and Windows security
 
-The current release exposes one user download: **Xenstride-Launcher-Setup.exe**. GitHub lists this SHA-256 for the Beta.8.0.2 installer:
+The current release exposes one user download: **Xenstride-Launcher-Setup.exe**. GitHub lists this SHA-256 for the Beta 9 installer:
 
 ```text
-bc3ab76ef574c706a847ebffb362f7be0823ac71242ed598a2f1d46bdc3131bd
+785e60a5463a7a68c003b31c2ed523ce287b39347631808b5beb4d0c8f690856
 ```
 
 The updater signature for the current beta is in the [beta update manifest](https://github.com/mkr2tl/xenstride-launcher/releases/download/beta/latest.json). The [verification guide](docs/VERIFY.md) uses Beta.6.1 as an example; always verify the exact version you downloaded.
